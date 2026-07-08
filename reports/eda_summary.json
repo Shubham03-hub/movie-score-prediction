@@ -1,0 +1,14 @@
+{
+  "n_films": 449,
+  "year_range": [
+    1920,
+    2025
+  ],
+  "avg_score": 84.23,
+  "median_score": 83.67,
+  "n_genres": 18,
+  "n_directors": 278,
+  "pct_with_oscar_win": 33.0,
+  "top_genre": "Drama",
+  "top_director_by_count": "Steven Spielberg"
+}

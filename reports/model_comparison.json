@@ -1,0 +1,29 @@
+{
+  "results": {
+    "linear_regression": {
+      "MAE": 2.064,
+      "RMSE": 2.524,
+      "R2": 0.336,
+      "MAPE": 2.438,
+      "cv_r2_mean": 0.235,
+      "cv_r2_std": 0.146
+    },
+    "random_forest": {
+      "MAE": 2.061,
+      "RMSE": 2.58,
+      "R2": 0.306,
+      "MAPE": 2.425,
+      "cv_r2_mean": 0.258,
+      "cv_r2_std": 0.145
+    },
+    "gradient_boosting": {
+      "MAE": 2.054,
+      "RMSE": 2.688,
+      "R2": 0.247,
+      "MAPE": 2.416,
+      "cv_r2_mean": 0.19,
+      "cv_r2_std": 0.189
+    }
+  },
+  "best_model": "linear_regression"
+}
