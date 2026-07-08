@@ -118,3 +118,8 @@ Three tabs:
   as directional, not production-grade.
 - No true held-out temporal split — a newer film's era isn't excluded from
   training, so there's a mild risk of era-specific overfitting.
+
+Author
+Shubham Panchal
+Data Analytics | Data Science | AI and Machine Learning | Business Intelligence
+LinkedIn: https://linkedin.com/in/shubham-panchal-a100282a8
